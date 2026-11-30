@@ -1,6 +1,12 @@
 # Chiral modular flow and boundary Markov length
 
-This repository contains four reproducible studies of free-fermion Chern-insulator ground states.
+This repository contains a series of reproducible studies of free-fermion Chern-insulator ground states.
+
+## Half-plane limit of growing-interval CMI
+
+At fixed interval lengths, extending the three rectangles into the bulk gives a strictly positive CMI per additional transverse row. The total grows linearly with depth, even where moderate widths appear to give a plateau. The per-row density decays with buffer length. The study compares finite rectangles against a separate transverse-momentum calculation and measures the signed boundary excess after subtracting the bulk.
+
+[Report and figure](followup/width_first_cmi/report.md) · [Order-of-limits derivation](followup/width_first_cmi/theory.md) · [Measurements](followup/width_first_cmi/data)
 
 ## Growing-interval boundary CMI
 
