@@ -1,6 +1,12 @@
 # Chiral modular flow and boundary Markov length
 
-This repository contains two reproducible studies of free-fermion Chern-insulator ground states.
+This repository contains three reproducible studies of free-fermion Chern-insulator ground states.
+
+## Half-plane boundary dynamics
+
+Direct single-cut calculations measure the connected quarter-regulated modular OTOC and the same boundary cell’s conditional mutual information. The half-plane data resolve a weak directed signal beyond the fastest band of a two-cell strip, as well as much larger fast-ray signals at the two exceptional masses.
+
+[Research report](followup/half_plane_otoc/report.md) · [PDF](followup/half_plane_otoc/report.pdf) · [Algorithms and reproduction](followup/half_plane_otoc/README.md) · [Signed results and numerical checks](followup/half_plane_otoc/data)
 
 ## Noiseless boundary Markov length
 

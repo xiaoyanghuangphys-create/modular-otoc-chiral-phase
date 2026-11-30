@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "Ny": 12288,
+  "Nx": 180,
+  "L": 22,
+  "twist": 0.3471,
+  "seconds": 43.280697792,
+  "peak_rss_bytes": 151371776,
+  "results": [
+    {
+      "m": -1.5,
+      "s": 64,
+      "y": -256,
+      "G": -1.7581140686808387e-11,
+      "reference_G": -1.7581140682468574e-11,
+      "relative_change": 2.4684476684910805e-10,
+      "relative_tolerance": 2e-05,
+      "passed": true
+    },
+    {
+      "m": -1.0,
+      "s": 32,
+      "y": 512,
+      "G": 2.541682372239875e-10,
+      "reference_G": 2.5263021151013214e-10,
+      "relative_change": 0.0060880514039138856,
+      "relative_tolerance": 0.025,
+      "passed": true
+    },
+    {
+      "m": -0.5,
+      "s": 64,
+      "y": 1024,
+      "G": 2.50872140210471e-08,
+      "reference_G": 2.4957154964296717e-08,
+      "relative_change": 0.0052112933920731574,
+      "relative_tolerance": 0.05,
+      "passed": true
+    }
+  ]
+}

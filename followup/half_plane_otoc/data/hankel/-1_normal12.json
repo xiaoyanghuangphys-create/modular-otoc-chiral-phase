@@ -1,0 +1,12 @@
+{
+  "m": -1.0,
+  "level": "normal12",
+  "L": 12,
+  "Nx": 128,
+  "Ny": 4096,
+  "twist": 0.313,
+  "seconds": 3.0992585830000006,
+  "max_hankel_omitted_block_estimate": 1.5208598186436299e-05,
+  "mean_unresolved_weight": 0.0001220713079876871,
+  "weight_sum_error": 1.9984014443252818e-15
+}
