@@ -1,6 +1,12 @@
 # Chiral modular flow and boundary Markov length
 
-This repository contains three reproducible studies of free-fermion Chern-insulator ground states.
+This repository contains four reproducible studies of free-fermion Chern-insulator ground states.
+
+## Growing-interval boundary CMI
+
+For a fixed-width marginal of the infinite-plane Chern insulator, the conditional mutual information of intervals of lengths ℓ, kℓ and ℓ vanishes as ℓ grows. The rates vary within the same Chern phase. This study compares single-row and wider strips, checks Chen and Grover’s continuum criterion, and tests the finite-aspect-ratio dependence.
+
+[Report and figure](followup/growing_interval_cmi/report.md) · [Fixed-width proof](followup/growing_interval_cmi/theory.md) · [Numerical data](followup/growing_interval_cmi/data)
 
 ## Half-plane boundary dynamics
 
