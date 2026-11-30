@@ -2,6 +2,12 @@
 
 This repository contains a series of reproducible studies of free-fermion Chern-insulator ground states.
 
+## Growing boundary probes and chiral central charge
+
+A dimension-independent extension of Theorem 3 controls the modular flow of arbitrary bounded end probes at fixed time. On times proportional to the interval length, a two-mode wave packet counts matched free chiral channels in the physical strip state. Two local kinetic densities with identical leading stress overlap give different fourth cumulants. Cooling the strip recovers the calibrated stress-tensor result, and hidden or hybridized channels explain the limits of the charge readout.
+
+[Report and figure](followup/extended_boundary_otoc/report.md) · [Theorem and proof](followup/extended_boundary_otoc/theorem.md) · [Continuum calculation](followup/extended_boundary_otoc/cft.md) · [Algorithms and reproduction](followup/extended_boundary_otoc/strip.md) · [Measurements](followup/extended_boundary_otoc/data)
+
 ## Half-plane limit of growing-interval CMI
 
 At fixed interval lengths, extending the three rectangles into the bulk gives a strictly positive CMI per additional transverse row. The total grows linearly with depth, even where moderate widths appear to give a plateau. The per-row density decays with buffer length. The study compares finite rectangles against a separate transverse-momentum calculation and measures the signed boundary excess after subtracting the bulk.
