@@ -1,4 +1,14 @@
-# Chiral modular-flow numerics
+# Chiral modular flow and boundary Markov length
+
+This repository contains two reproducible studies of free-fermion Chern-insulator ground states.
+
+## Noiseless boundary Markov length
+
+The follow-up proves finite Markov length for generic chiral representatives at fixed strip width. At two exceptional masses a one-site boundary core rules out every exponential CMI bound directly in the infinite half-plane. The generic half-plane case remains open. Matched finite-volume results, spectral proofs, error diagnostics, disk chirality and regulated modular propagation accompany the report.
+
+**[Research report](followup/noiseless_boundary_markov/report.md) · [PDF](followup/noiseless_boundary_markov/report.pdf) · [Algorithm](followup/noiseless_boundary_markov/algorithm.md) · [Reproduction](followup/noiseless_boundary_markov/README.md) · [Data](followup/noiseless_boundary_markov/data) · [Figures](followup/noiseless_boundary_markov/figures)**
+
+## Earlier study of modular dynamics
 
 A reproducible Gaussian-fermion study of entanglement-cut locality, directed regulated propagation, and the ordinary circuit depth of finite modular unitaries.
 
@@ -27,4 +37,4 @@ Use `python scripts/reproduce.py --full` to regenerate all raw data and repeat t
 - [Raw static profiles](data/static_profiles.csv) measure the entire exterior. The [wide-strip CMI](data/static_tail_wide.csv) uses a local resolvent; the [same-geometry interlacing result](data/static_interlacing.csv) provides an independent evaluation. Tables retain negative roundoff values.
 - Figures are available in PNG with companion PDF or SVG. Stored `.npz` maps use signed tangential coordinates and contain $F(s,y)$, the one-probe $Q$, time and coordinate axes. Recover $F_d=Q^2$, $G=F-F_d$ and temporal changes from these arrays. Missing threshold crossings in the CSVs are blank.
 
-All postprocessing is local. The exact support convention and operator-norm error model are explained in the report. Exponential pure-edge CMI and a thermodynamic fixed-threshold butterfly velocity remain open.
+All postprocessing is local. The exact support convention and operator-norm error model are explained in the report. The follow-up above addresses the original boundary CMI question. A thermodynamic fixed-threshold butterfly velocity remains open.

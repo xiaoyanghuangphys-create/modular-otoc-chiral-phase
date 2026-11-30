@@ -1,0 +1,15 @@
+{
+  "runtime_seconds": 32.96,
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "machine": "arm64",
+  "precision": "double complex",
+  "weights": "sum of squared spinor entries at site; float32 storage only, accumulation in float64",
+  "index": "model_Wwidth_ky, _p[k, particle_or_hole, ascending_rank], _weights[k,p_or_h,depth_index,rank], _depths",
+  "quadrature": "uniform transverse periodization, repeated at twice Nx at minimizing momentum",
+  "src_sha256": {
+    "src/strip_spectrum.py": "dfebee75f0c1eec0b92243e47e1ee9d590b55314e8263430989a72b915fcef8f",
+    "scripts/run_spectral.py": "c74c2e2c8efa438a762898e805dbdf615138bf2717121e01bce8c44c8eee9906"
+  }
+}

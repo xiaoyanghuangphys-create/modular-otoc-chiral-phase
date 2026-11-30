@@ -1,0 +1,102 @@
+{
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "pandas": "2.3.3",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "blas_threads": 1,
+  "stages": [
+    {
+      "stage": "main",
+      "expected_rows": 605,
+      "rows": 605,
+      "sum_row_seconds": 371.47064461599996,
+      "max_row_seconds": 12.666183290999982
+    },
+    {
+      "stage": "size",
+      "expected_rows": 105,
+      "rows": 105,
+      "sum_row_seconds": 228.75057104199988,
+      "max_row_seconds": 17.330482874999994
+    },
+    {
+      "stage": "sizefill",
+      "expected_rows": 330,
+      "rows": 330,
+      "sum_row_seconds": 250.05462999399995,
+      "max_row_seconds": 15.137069542000006
+    },
+    {
+      "stage": "margin",
+      "expected_rows": 4,
+      "rows": 4,
+      "sum_row_seconds": 111.874925209,
+      "max_row_seconds": 29.880747875
+    },
+    {
+      "stage": "twist",
+      "expected_rows": 150,
+      "rows": 150,
+      "sum_row_seconds": 14.820709495999985,
+      "max_row_seconds": 0.5888414160000002
+    },
+    {
+      "stage": "scan",
+      "expected_rows": 164,
+      "rows": 164,
+      "sum_row_seconds": 50.00140104399995,
+      "max_row_seconds": 4.096364749999999
+    },
+    {
+      "stage": "extended",
+      "expected_rows": 12,
+      "rows": 12,
+      "sum_row_seconds": 151.73044204099995,
+      "max_row_seconds": 36.082777541999995
+    },
+    {
+      "stage": "frontier",
+      "expected_rows": 24,
+      "rows": 24,
+      "sum_row_seconds": 1094.5170416640003,
+      "max_row_seconds": 305.80657370899996
+    }
+  ],
+  "direct_entropy_checks": [
+    {
+      "twist": 0,
+      "direct": 0.015707656072498466,
+      "resolvent": 0.015707656072593033,
+      "difference": -9.456671556939966e-14
+    },
+    {
+      "twist": 0.5,
+      "direct": 0.01571584565077444,
+      "resolvent": 0.015715845651105106,
+      "difference": -3.3066605009679506e-13
+    },
+    {
+      "twist": 0.173,
+      "direct": 0.015709956260172575,
+      "resolvent": 0.015709956260529505,
+      "difference": -3.569297635230839e-13
+    }
+  ],
+  "two_clean_quick_runs_max_abs_cmi_difference": 0.0,
+  "quick_rows": 6,
+  "negative_min_cmi": -4.623667888229748e-13,
+  "logt_negative_mass_min": -5.273909573206529e-13,
+  "max_abs_error_conditional_increment": 6.549097811910272e-16,
+  "max_abs_particle_hole_difference": 3.35476629145478e-13,
+  "max_abs_order_change": 5.843014029078441e-14,
+  "worst_occupation_excursion": 2.3092638912203256e-14,
+  "antiunitary_max_imaginary": 5.551115123125783e-17,
+  "max_positive_ell_step_fixed_width": 3.9622644283455485e-14,
+  "max_width_nesting_violation_at_unchanged_AB": 1.7630005528374015e-13,
+  "max_positive_svd_bound_violation_above_floor": 0.0,
+  "max_marginal_dimension": 8450,
+  "max_one_dense_real_matrix_MiB": 544.7578430175781,
+  "largest_interlacing_difference": 1.1342525406208199e-13
+}

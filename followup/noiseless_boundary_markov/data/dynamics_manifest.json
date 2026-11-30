@@ -1,0 +1,17 @@
+{
+  "elapsed_seconds": 41.499978917,
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "seed": "all grids deterministic",
+  "smoke": false,
+  "threads": 1,
+  "geometry": "periodic square-lattice parent, x=0..W-1, y periodic; disk clockwise sectors, center half-site offset in both coordinates; no noise",
+  "convention": "C_ij=<cj^dagger ci>, s dimensionless, evolve source, y increasing along positive tangent; F at -y gives moving-source convention",
+  "source_sha256": {
+    "followup/noiseless_boundary_markov/scripts/dynamics_candidate.py": "e5298662bfe6e94d71baf3d02e095db1be5f0eab0bec5526ffdf73c3250f41b1",
+    "src/chiral_modular/commutator.py": "164e48f3a714ed3e1cbdd8eb2112907edb53b5a29bfd416612af84b81abf9c07",
+    "src/chiral_modular/dynamics.py": "3de3a4c1a0466328a603941c10bed98622e11855ebf568f3bf5e418a448aff12",
+    "src/chiral_modular/models.py": "36e71b7f8998559df087babb7280a03e59986f481469f03a5f4918d1b466dd5f"
+  }
+}

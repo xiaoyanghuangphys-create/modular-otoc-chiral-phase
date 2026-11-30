@@ -1,0 +1,50 @@
+{
+  "checks": [
+    {
+      "quantity": "CMI m=-1.5, W=64, ell=16",
+      "max_abs_difference": 0.0,
+      "tolerance": 8e-13
+    },
+    {
+      "quantity": "CMI m=-1, W=64, ell=40",
+      "max_abs_difference": 0.0,
+      "tolerance": 8e-13
+    },
+    {
+      "quantity": "CMI m=-0.5, W=64, ell=30",
+      "max_abs_difference": 0.0,
+      "tolerance": 8e-13
+    },
+    {
+      "quantity": "CMI m=2.5, W=64, ell=20",
+      "max_abs_difference": 0.0,
+      "tolerance": 8e-13
+    },
+    {
+      "quantity": "MI 20-block comparison",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-19
+    },
+    {
+      "quantity": "disk J, radius 12",
+      "max_abs_difference": 0.0,
+      "tolerance": 3e-08
+    },
+    {
+      "quantity": "F at all 256 targets, s=0,12",
+      "max_abs_difference": 0.0,
+      "tolerance": 2e-11
+    },
+    {
+      "quantity": "disconnected baseline Q",
+      "max_abs_difference": 0.0,
+      "tolerance": 2e-12
+    }
+  ],
+  "elapsed_seconds": 23.874265084,
+  "python": "3.9.6",
+  "architecture": "arm64",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "scope": "Partial reproduction from source. Archived arrays used only for final comparison."
+}
