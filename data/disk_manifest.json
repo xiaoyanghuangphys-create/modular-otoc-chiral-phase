@@ -1,0 +1,16 @@
+{
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "source_sha256": {
+    "configs/disk.json": "cb03def75e8a078f9342a92221bb31ccf8f9fd514348590c1e00ecf20cd2b0b8",
+    "src/chiral_modular/models.py": "36e71b7f8998559df087babb7280a03e59986f481469f03a5f4918d1b466dd5f",
+    "src/chiral_modular/commutator.py": "164e48f3a714ed3e1cbdd8eb2112907edb53b5a29bfd416612af84b81abf9c07",
+    "scripts/run_commutator.py": "4e71ec948262e37d1d3666596dc663b897d7da3d90ff457e6713acf1e249d26f",
+    "tests/test_commutator.py": "a38ceba362eb3ed3c185cb6ea17a265cdfd55ff34079588181c35e4f0b71249f"
+  },
+  "basis": "site-major, two orbitals",
+  "seed": 21397,
+  "log": "natural",
+  "evolution": "rho^is"
+}

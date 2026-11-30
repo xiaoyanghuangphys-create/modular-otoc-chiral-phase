@@ -1,0 +1,24 @@
+{
+  "seed": "deterministic grids",
+  "versions": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1"
+  },
+  "files_sha256": {
+    "src/chiral_modular/models.py": "36e71b7f8998559df087babb7280a03e59986f481469f03a5f4918d1b466dd5f",
+    "src/chiral_modular/dynamics.py": "3de3a4c1a0466328a603941c10bed98622e11855ebf568f3bf5e418a448aff12",
+    "scripts/run_dynamics.py": "49e46086850c18a6affb9f648626f0ebcfc4c7a4d1dd1b1f2e7c2c057ff45f5f"
+  },
+  "revision": "source hashes before initial commit",
+  "geometry": "periodic parent, cylinder x=0,...,W-1 and y mod Ly, source (depth,0), target (depth,x); buffers use internal graph distance",
+  "convention": "fixed source evolves with exp(+i s h); moving probe convention equals fixed-source F(s,-x)",
+  "contour": "exact covariance weights; logarithm calculated using capped particle/hole probabilities only in time phases",
+  "thresholds": [
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "elapsed_seconds": 11.88642975
+}

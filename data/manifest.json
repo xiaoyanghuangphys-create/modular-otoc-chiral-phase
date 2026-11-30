@@ -1,0 +1,301 @@
+{
+  "source_revision_at_indexing": "195423117c75574ec9995ea68f9ba0624215bc1f",
+  "source_tree_sha256": {
+    "configs/disk.json": "cb03def75e8a078f9342a92221bb31ccf8f9fd514348590c1e00ecf20cd2b0b8",
+    "configs/layout.typ": "a7967c57905fe766b16887d64d8198a37d995e2da43f84c2446a862a864716c1",
+    "scripts/assemble_report.py": "159f30b63d4ad7d997903f21dcb761bb60410f5d83d746efaf9403eacf612a0f",
+    "scripts/check_depth_svd.py": "c2ccee940c45e4d39a334e2774afad185381d41ebce6f2836ba3cf1ab47467f7",
+    "scripts/check_precision.py": "00102a80ae2117f9bcaeedc91da766109b99a048a50a4eadbb3519b0f1dfff57",
+    "scripts/check_static_interlacing.py": "d1cadd56ba335d250074d06b502078895819ac8803aac18cc3b9e534bc9708ea",
+    "scripts/check_static_tail.py": "3a6cff04a5a2117c916ea305363e8bf95e1f1f4287f2d2ee5847e63b9246901b",
+    "scripts/compare_runs.py": "0fb7b65384c3dbbca6f91d3dc5462d0e19e3247cbb2e05015ce59230166b89b5",
+    "scripts/plot_atlas.py": "9b20abd95e0a313eec5713321768c92d67ee95f902bc547cfabb8748ba653117",
+    "scripts/plot_commutator.py": "190114fbcc5e191a66bdbc7333f93921531cfa20f43622490ce773eb0701ecc3",
+    "scripts/plot_dynamics.py": "b7c5bad5f050ee209ff02e4b7057155678cc99ef8c0306714314978c1bbb8142",
+    "scripts/plot_static.py": "327110e34b2df812cd04c851740a5e7b993c05ef4f8e72d768e1695846745f1b",
+    "scripts/plot_static_tail.py": "6e04c03b165ecb1d285b35560096f5eb1ae782071448dec27abd98f36eb6fcdd",
+    "scripts/render_report.py": "948c38afd50374c94dcc7cc60981b8b1b643bfbd4e4417e606f523992fbb985f",
+    "scripts/reproduce.py": "bce8fed2ae1b412258de35b9ed6a44eb5913dc26ac345e71c9394205bd99ce78",
+    "scripts/run_commutator.py": "4e71ec948262e37d1d3666596dc663b897d7da3d90ff457e6713acf1e249d26f",
+    "scripts/run_dynamics.py": "49e46086850c18a6affb9f648626f0ebcfc4c7a4d1dd1b1f2e7c2c057ff45f5f",
+    "scripts/run_mass_scan.py": "87079554ad13f4ccf3a5db4e2e005323e45e6455564e9122790c79bc0ff4b88b",
+    "scripts/run_noise.py": "60d1abe39b7899079b61973b8c936e5b0c142f898fa9d69e035c3110aeac6f6c",
+    "scripts/run_purification.py": "326746998d8b2f0b35e729c739efb03df97dad5a717191ac4e1b6d0ef7cbfa9b",
+    "scripts/run_static.py": "9eab6e019c27e643a592b205cc32b99aff2645a78f104d8653ad6ff79e5be5a9",
+    "scripts/run_static_tail.py": "35a3a4cc0ec0e60b319525009b5b58345eb6a4c15731eebdc138aba2120ba26d",
+    "scripts/summarize.py": "f010185f68f933d0af2a9fcc2623257017bb6c84c917f77a6cbdc753b5bf39c5",
+    "src/chiral_modular/__init__.py": "886fa8ecd69429c32ddb622161b67a1f6c6cfa9a652b2857995f48f13bf66d42",
+    "src/chiral_modular/commutator.py": "164e48f3a714ed3e1cbdd8eb2112907edb53b5a29bfd416612af84b81abf9c07",
+    "src/chiral_modular/dynamics.py": "3de3a4c1a0466328a603941c10bed98622e11855ebf568f3bf5e418a448aff12",
+    "src/chiral_modular/edge_resolvent.py": "d798135138ada30b63a3098bd5fa9cd66d819c5684fb383fcbefa6757f3049b9",
+    "src/chiral_modular/models.py": "36e71b7f8998559df087babb7280a03e59986f481469f03a5f4918d1b466dd5f",
+    "src/chiral_modular/purification.py": "65a54526ae567f417826cb7992b5706ff5c6d6ec90d19060ddb98f2456fece3c",
+    "src/chiral_modular/static.py": "566c4b0fedb6146bae1de805b4b6a89250efbcce9ebc1c92c92e5821ce6c8f41",
+    "tests/test_commutator.py": "a38ceba362eb3ed3c185cb6ea17a265cdfd55ff34079588181c35e4f0b71249f",
+    "tests/test_depth.py": "2b824fb7066c90362fa96528ac104da9540583397e045a142c3424a663364460",
+    "tests/test_dynamics.py": "23930fb4d2444c9d9682dac1733bdea17c1ce53bef2e09d1e2c6f2fb9bda2035",
+    "tests/test_purification.py": "92af2abc0b534f3c0732839aa21ef04728c85a9aaa198a5577087f98ddd2ee8f",
+    "tests/test_static.py": "65e217ce0398eeef523ef85a96c2986e04eccfce1d05c5da75ca7b3a35eb2e6f",
+    "tests/test_theory.py": "91e7fc63a125bf9f2beadf314c1c9dcf2614160f92298d9447cf0433796deed7"
+  },
+  "data_sha256": {
+    "data/additional_static/static_asymmetric.csv": "18ad0ab5010a3a4391dd30965d5c864588e971e5951da820a926f100b231417e",
+    "data/additional_static/static_effective_lengths.csv": "a2a080b210e90e511140b6bb6204afed10e96a71a9e0f772503239c98d61cf16",
+    "data/additional_static/static_envelopes.csv": "588b53e743236366f8b67d25a961fe11ff2c7032e758fae645b714b8e1bc88b3",
+    "data/additional_static/static_fit_residuals.csv": "698e10ab58134c5668dd6d9138352aed0f7c7ac02bed6d3a2d9de41c48f2440a",
+    "data/additional_static/static_fits.csv": "97ef5542b5153106b9dbd5f0398fed772fb9336cbeef5af2f15fbf4f3dc2f28d",
+    "data/additional_static/static_lengths.csv": "85139b60cc00088fa4a8b539beb60e07ae894c11671238536379fb0077318ef8",
+    "data/additional_static/static_profiles.csv": "f5cda921a78004132342533921a882096d03a1fc3237f47ad916b819a14dab3d",
+    "data/depth_svd.csv": "8cf0d646c63aefeda5bf59e68744494b1759da6808caf6a923febd3e11d993f4",
+    "data/disk.csv": "0ba2db94f426a1ff7ad4e58212e8170fae5be78cfc2424c729b5c172d81038bb",
+    "data/disk_ED.json": "605e28091afecbfa8898b330b44209bca58ddf3533bab2ce433b48002d9e8501",
+    "data/disk_manifest.json": "1a01274598f78203b5a866636ed7f63950b7000083a713f07ca59ff370af28cb",
+    "data/disk_noise.csv": "e848124159de626e4f25841b5ed79904b37923011ab2155ca7d73f8ee57756a0",
+    "data/disk_noise_response.csv": "3c4cba584c3d7160bafbad933aca97bfb17bdb6aa55194d59df92b7ddcd62c79",
+    "data/disk_response.csv": "ada43cf963ca2212e11bd6aa30a1c7fa4b0aee1e4f1357d5ceccbcbd469698e3",
+    "data/dynamics_conventions.csv": "589096726a1481172caa3c36c3f7f34f2ac034fc74acfe3b63791fc86415de12",
+    "data/dynamics_depth.csv": "c33ee325442f491507a1f896f1eaf9ffbf54b74b3cedee993035d89334dfd4d2",
+    "data/dynamics_fronts.csv.gz": "3fb84bf787e33c113ea2dc9124904b519dbe0f60fb0850880ba07f13882234ad",
+    "data/dynamics_manifest.csv": "81a445bbd659c56010576d88d55aba7fe2e5dc036c406f8d41acb16d84098e04",
+    "data/dynamics_maps/late_m1_W10_Ly1024_0_orb1_e1e-11_p0.npz": "ba927a1e0608a3e791aa6b950696911f08e3726d1ea98605c2e37ce4d498e7e7",
+    "data/dynamics_maps/late_m1_W10_Ly2048_0_orb1_e1e-11_p0.npz": "78f9792b49be4102976d862709c7237ed2b897973a087b35355c8739a380b6a8",
+    "data/dynamics_maps/late_m1_W10_Ly4096_0_orb1_e1e-11_p0.npz": "b886bdc52f85191d60c0fdcabe28fd99997fb8f05ab069cf850f7d7eea3d2199",
+    "data/dynamics_maps/late_m1_W10_Ly8192_0_orb1_e1e-11_p0.npz": "07c9090a5d29156f0fc4193b126acec97de495789ea8a6f5696f14a527f5dc8b",
+    "data/dynamics_maps/late_precision_m1_W10_Ly4096_0_orb1_e1e-08_p0.npz": "c885ce3a00a4a780d42c4342ba71f79f01d0be74edcdc6d5d922b7ad462b86ad",
+    "data/dynamics_maps/late_precision_m1_W10_Ly4096_0_orb1_e1e-14_p0.npz": "5e7b20b848040aa7d72d353006911e9cf1cbd5c225fb8cf9dda0113e4bb8c9fa",
+    "data/dynamics_maps/late_width_m1_W16_Ly2048_0_orb1_e1e-11_p0.npz": "960854433a279caed9bde4565b733e8e7004f752c1a184c42c61193035b760f2",
+    "data/dynamics_maps/late_width_m1_W16_Ly4096_0_orb1_e1e-11_p0.npz": "3318d37b1dd07ada131767382b1afdc53cde429ae01d8661e47ecf64dcd8e496",
+    "data/dynamics_maps/late_width_m1_W6_Ly2048_0_orb1_e1e-11_p0.npz": "2fdfe9970b623825091a7de14607c6b6ec080707ab321044d2df0245a4c7ed2f",
+    "data/dynamics_maps/main_aniso_W10_Ly256_0_minus_y_e1e-11_p0.npz": "a22b70417abc9b224b7e0bb818fb75c90eec38d301d9329d02292fbae8ad3e46",
+    "data/dynamics_maps/main_aniso_W10_Ly256_0_onsite_e1e-11_p0.npz": "4b0e678c3f0fe697fd524fa0f8f6e0806dc6d2c289902ac880888c5a7284ca8f",
+    "data/dynamics_maps/main_aniso_W10_Ly256_0_orb1_e1e-11_p0.npz": "45b81f1b39f601a3e13d695a81dbf01e1cacd7fa7eaf810bd30fe272247a7ddd",
+    "data/dynamics_maps/main_aniso_W10_Ly256_0_plus_x_e1e-11_p0.npz": "5b39a7adb5bda6d772f13ad259cfcda51788736f7b5f19b3918abb3a4f2b99e2",
+    "data/dynamics_maps/main_aniso_W10_Ly256_0_plus_y_e1e-11_p0.npz": "89d85356969c36722c2d9a931cf8c37523c53f86ef0d627e3c7eae2d19fa06d3",
+    "data/dynamics_maps/main_aniso_W10_Ly256_1_orb1_e1e-11_p0.npz": "34fd31baf36dc506172b87718da1e751e46e1ec1bb466e7633c840d159ffac0c",
+    "data/dynamics_maps/main_aniso_W10_Ly256_4_orb1_e1e-11_p0.npz": "be074fbac613311687f9b466555bc453166c2351d86e831d8ae7c5c6309925db",
+    "data/dynamics_maps/main_aniso_W10_Ly256_9_orb1_e1e-11_p0.npz": "15403701b10beec85f9ce2195a98534ff3e5f1c89c108f238b7fa0ac698b266d",
+    "data/dynamics_maps/main_atomic_W10_Ly256_0_minus_y_e1e-11_p0.npz": "68b1a013dce8e4a54b472a315321e19b334d130e0d17b420c6b638006bf38d74",
+    "data/dynamics_maps/main_atomic_W10_Ly256_0_onsite_e1e-11_p0.npz": "425fce5ce3bdb23e29651a3d1ae3d7d514afeba3ecc2c495baa102d701eb46b2",
+    "data/dynamics_maps/main_atomic_W10_Ly256_0_orb1_e1e-11_p0.npz": "425fce5ce3bdb23e29651a3d1ae3d7d514afeba3ecc2c495baa102d701eb46b2",
+    "data/dynamics_maps/main_atomic_W10_Ly256_0_plus_x_e1e-11_p0.npz": "68b1a013dce8e4a54b472a315321e19b334d130e0d17b420c6b638006bf38d74",
+    "data/dynamics_maps/main_atomic_W10_Ly256_0_plus_y_e1e-11_p0.npz": "68b1a013dce8e4a54b472a315321e19b334d130e0d17b420c6b638006bf38d74",
+    "data/dynamics_maps/main_atomic_W10_Ly256_1_orb1_e1e-11_p0.npz": "425fce5ce3bdb23e29651a3d1ae3d7d514afeba3ecc2c495baa102d701eb46b2",
+    "data/dynamics_maps/main_atomic_W10_Ly256_4_orb1_e1e-11_p0.npz": "425fce5ce3bdb23e29651a3d1ae3d7d514afeba3ecc2c495baa102d701eb46b2",
+    "data/dynamics_maps/main_atomic_W10_Ly256_9_orb1_e1e-11_p0.npz": "425fce5ce3bdb23e29651a3d1ae3d7d514afeba3ecc2c495baa102d701eb46b2",
+    "data/dynamics_maps/main_m1_W10_Ly256_0_minus_y_e1e-11_p0.npz": "409186c07c7021090cf8bb2aa9c04eeee96d03be2b5acbbccea1f0eb2674c8e1",
+    "data/dynamics_maps/main_m1_W10_Ly256_0_onsite_e1e-11_p0.npz": "dc5b69f982a2d45732fde82f4014f341ef7f330570c1b1f167246dafb0b3b3a9",
+    "data/dynamics_maps/main_m1_W10_Ly256_0_orb1_e1e-11_p0.npz": "d65dd970ecbd10ee162e10a4c039c875238ac86e55f4c3bfcfb8e444fd2ce8ed",
+    "data/dynamics_maps/main_m1_W10_Ly256_0_plus_x_e1e-11_p0.npz": "0275675254eec8e0e595d1bccf3f219c095c4ac207564f6083ac2803d2221dee",
+    "data/dynamics_maps/main_m1_W10_Ly256_0_plus_y_e1e-11_p0.npz": "cb8e42dd174fd5ef00ea3b8c2b5d466ec99caa9c1ed9a4bbac369d0816b12d2f",
+    "data/dynamics_maps/main_m1_W10_Ly256_1_orb1_e1e-11_p0.npz": "5670c41ad2b5f9c48b0f87c3a5c1745839b2ad837d4d3d8c3ce215fd41ddc6a1",
+    "data/dynamics_maps/main_m1_W10_Ly256_4_orb1_e1e-11_p0.npz": "e1c3cba9238bef64f48bae80f9b32b11f91c98e423899c9866998040c75077b7",
+    "data/dynamics_maps/main_m1_W10_Ly256_9_orb1_e1e-11_p0.npz": "b9b5574e8dddecd5827985fd44878a1bd1550266d9232eaaadeb8f2ec5a62cb0",
+    "data/dynamics_maps/main_p1_W10_Ly256_0_minus_y_e1e-11_p0.npz": "6c570714fe2bc9b553ff532711aa3ebf73fea2fe4c57b7e9d12513c4ee360df0",
+    "data/dynamics_maps/main_p1_W10_Ly256_0_onsite_e1e-11_p0.npz": "c4040d0c4ec83ea1e82784b196e6637fec474c359560e5ad68dd54d64214c94f",
+    "data/dynamics_maps/main_p1_W10_Ly256_0_orb1_e1e-11_p0.npz": "d33048b054a277e6e7930efe447ddc0d72f38470d70739e0a0dc2268ae962de5",
+    "data/dynamics_maps/main_p1_W10_Ly256_0_plus_x_e1e-11_p0.npz": "7f27a4bc6f0bbcd8b866a5bc33a3992fc9b2783a7d0c9a224f05d971e8302c0c",
+    "data/dynamics_maps/main_p1_W10_Ly256_0_plus_y_e1e-11_p0.npz": "fae5d283c0a6c7e3cc1758936416835d7d3f45796e24e565b90f601ab803e5fa",
+    "data/dynamics_maps/main_p1_W10_Ly256_1_orb1_e1e-11_p0.npz": "6ad4696dd1e667636ee80234b1d44d62e6459fd7ba90979df149602e1c86fd3b",
+    "data/dynamics_maps/main_p1_W10_Ly256_4_orb1_e1e-11_p0.npz": "e1e5d357d88067386b49cfdf9d307354f199953da6ba412378060651e9fa5116",
+    "data/dynamics_maps/main_p1_W10_Ly256_9_orb1_e1e-11_p0.npz": "b7cbe5a1f499c2d06cf4264f7fdeefe98c03e2e40602256edb13d36d3d3d5102",
+    "data/dynamics_maps/main_p3_W10_Ly256_0_minus_y_e1e-11_p0.npz": "7f9ab3a533d99572230ac000a9907c0857d291d37b35d47e99b0ee51cfe75fef",
+    "data/dynamics_maps/main_p3_W10_Ly256_0_onsite_e1e-11_p0.npz": "5987d886b0759525a165bbef971062f9dce89953532652de9708849e89a71f5e",
+    "data/dynamics_maps/main_p3_W10_Ly256_0_orb1_e1e-11_p0.npz": "0715b37fd352ad4db1ef4a0aa2973d1b79471f743f34eed9a25a74a17d45b9be",
+    "data/dynamics_maps/main_p3_W10_Ly256_0_plus_x_e1e-11_p0.npz": "b3ef457cd48f3b372f54faf559422df351d0ed3fea262e67deaf6d8133aa57c5",
+    "data/dynamics_maps/main_p3_W10_Ly256_0_plus_y_e1e-11_p0.npz": "a3c30b7206adbb71d7514ee2e985b2aae22b3fab97d18b28898a7e6b4d9e3516",
+    "data/dynamics_maps/main_p3_W10_Ly256_1_orb1_e1e-11_p0.npz": "2f692c5346ecccecdfe61bb8cff88e7a098280e8bf7e3ea40d3b07c25dd03437",
+    "data/dynamics_maps/main_p3_W10_Ly256_4_orb1_e1e-11_p0.npz": "4403d6b119674deab281d022e3e801e0caff13f09fdb5464e4225cc3731ab81a",
+    "data/dynamics_maps/main_p3_W10_Ly256_9_orb1_e1e-11_p0.npz": "39ceaa79912f1cde9dd18ee2946d1ae3a78fa081ec06d2cce94f462abdb4b7f1",
+    "data/dynamics_maps/main_rev_W10_Ly256_0_minus_y_e1e-11_p0.npz": "c29c07d3729228ebfff2a391ef6b7f3747629e41eca9a4a6274f32c7f4413e65",
+    "data/dynamics_maps/main_rev_W10_Ly256_0_onsite_e1e-11_p0.npz": "73bc548320648c31aed3046697c45fceceb7c62dc1e4b25c3ad9b02f43ed7433",
+    "data/dynamics_maps/main_rev_W10_Ly256_0_orb1_e1e-11_p0.npz": "4836519cc232421ae4d10a3ace0d2c956a66ba623569aec7a1a62a6dc33e8820",
+    "data/dynamics_maps/main_rev_W10_Ly256_0_plus_x_e1e-11_p0.npz": "dfe47ddad81fa8774485b16406fc19c3f802506a8209e9831e9d2803f0d3f12a",
+    "data/dynamics_maps/main_rev_W10_Ly256_0_plus_y_e1e-11_p0.npz": "6829e6fe728d9e24a0b1bf2c913dbed759dfab42a30a323e10ea61ea2ad9092a",
+    "data/dynamics_maps/main_rev_W10_Ly256_1_orb1_e1e-11_p0.npz": "0edaf112ebba86c3d2a4c215a79702ee5131fffe8e0f4210eb7fbb1c33b73038",
+    "data/dynamics_maps/main_rev_W10_Ly256_4_orb1_e1e-11_p0.npz": "a6026a50df7aca6e60f833a70c9dde2366ef638244ed1dcd7d1bd4d1553a1e8b",
+    "data/dynamics_maps/main_rev_W10_Ly256_9_orb1_e1e-11_p0.npz": "b98245514f777f8d3e8de0c61fe88c58dc462c65b0fb1698ce6b6d3c3c7d5774",
+    "data/dynamics_maps/noise_m1_W10_Ly256_0_orb1_e1e-11_p0.01.npz": "cc0bdb9a42701f8551bef2f1292229581b71c022741f7d63eeb35e561f11fab1",
+    "data/dynamics_maps/noise_m1_W10_Ly256_0_orb1_e1e-11_p0.05.npz": "09a56b58e4b4e56533a1cd10e971d9d294a648a84cb12150663078a5fc8e9e4c",
+    "data/dynamics_maps/noise_m1_W10_Ly256_0_orb1_e1e-11_p0.15.npz": "75bc75c46d3a402f49f878ecc8527424cebb3c64304e1c8bd7b5e1e9d073ff14",
+    "data/dynamics_maps/noise_m1_W10_Ly256_0_orb1_e1e-11_p0.3.npz": "3ff245b10fa3b13d62dc503f5aee0eebeff20a5dfe9645b2ee57594f7d162008",
+    "data/dynamics_maps/noise_m1_W10_Ly256_0_orb1_e1e-11_p0.6.npz": "bf3bae42b626c33a32f8b1b43e2201450b9034e7ee680d242050fd045bae3bcf",
+    "data/dynamics_maps/noise_m1_W10_Ly256_0_orb1_e1e-11_p1.npz": "78f58e0e694cb112ffb1054f12506e101466eefe718fac1222002eef353334b8",
+    "data/dynamics_maps/precision_aniso_W10_Ly256_0_orb1_e1e-08_p0.npz": "b4fbfc66502e5b55780477a64ec73e12698c51078d08c3f34290f2322fade45b",
+    "data/dynamics_maps/precision_aniso_W10_Ly256_0_orb1_e1e-14_p0.npz": "852f7ce1d43c71cb22ebbae9628e360d9b925bde680b275c1fb315132ce192c8",
+    "data/dynamics_maps/precision_aniso_W10_Ly256_0_plus_y_e1e-08_p0.npz": "9ddb286f9f15ed7c8b46c4dd2323bf18b81a28d6a5c2e8da49ea14e33a1cf33b",
+    "data/dynamics_maps/precision_aniso_W10_Ly256_0_plus_y_e1e-14_p0.npz": "3a3a772cd13152e07c3f20f0a1991e7b47d3a919ac415d3b3f4a8d0025c91dc2",
+    "data/dynamics_maps/precision_aniso_W10_Ly256_4_orb1_e1e-08_p0.npz": "14760204fb559715e445474e40317a0ec16fa4f4f52a740fe94a804c893bf610",
+    "data/dynamics_maps/precision_aniso_W10_Ly256_4_orb1_e1e-14_p0.npz": "7f35df6857f951a4e4cb45ef47d472d5da52dde3cb871717b96a44eeaf1e7c9e",
+    "data/dynamics_maps/precision_m1_W10_Ly256_0_orb1_e1e-08_p0.npz": "6342bfc5d01180680d450b7a8cf9edaf5f2e5bce54039ececcea240ad664c246",
+    "data/dynamics_maps/precision_m1_W10_Ly256_0_orb1_e1e-14_p0.npz": "4d1bfc69112993d08be6bc51dc53a9bce7e45de9dbb4884af0ab64213297ffd0",
+    "data/dynamics_maps/precision_m1_W10_Ly256_0_plus_y_e1e-08_p0.npz": "ecd2f7dab79d33f49c42b0c3272742b3218c01dd3de3d5d72137146fd0a1791a",
+    "data/dynamics_maps/precision_m1_W10_Ly256_0_plus_y_e1e-14_p0.npz": "4aecad521c2f5f9c00b90b8960de06f2cf5d1c8fe5ff053794caaa3ac7c0aa1a",
+    "data/dynamics_maps/precision_m1_W10_Ly256_4_orb1_e1e-08_p0.npz": "965f29fcb83c5cdfe874725a114f8f4568d2a7934580407ba319ad50222ba296",
+    "data/dynamics_maps/precision_m1_W10_Ly256_4_orb1_e1e-14_p0.npz": "87c918e35368ace145d523eb9b7b645de4936c4ed50abe5c8a210d154ad82643",
+    "data/dynamics_maps/precision_p3_W10_Ly256_0_orb1_e1e-08_p0.npz": "6056ad0d1210e604c54c5829c27be7ebbf2f8ef9be883434aedfe7cd59acfdad",
+    "data/dynamics_maps/precision_p3_W10_Ly256_0_orb1_e1e-14_p0.npz": "51eafe97603cde2cce17e4129a311e5b5c74aa6de8fc637f141e5df5c22fea0d",
+    "data/dynamics_maps/precision_p3_W10_Ly256_0_plus_y_e1e-08_p0.npz": "58c1871cf1531e14ce56855c68cfa4a9982045c8662d598d0cc0fb42ac87db23",
+    "data/dynamics_maps/precision_p3_W10_Ly256_0_plus_y_e1e-14_p0.npz": "e96269452cb14cefe2a7ca14fa4332bf4ea5031b0a13eef82dac367230497ef9",
+    "data/dynamics_maps/precision_p3_W10_Ly256_4_orb1_e1e-08_p0.npz": "dfdda778d523d3db2f948e0821329cc340bab8f44b015a8eeec7cc560e3790a4",
+    "data/dynamics_maps/precision_p3_W10_Ly256_4_orb1_e1e-14_p0.npz": "d3970bbdfe2fdb8095cabfae79500a3432b43af54bf87c141b80c4905f38879b",
+    "data/dynamics_maps/sizes_m1_W10_Ly1024_0_orb1_e1e-11_p0.npz": "7fe6de47b2c03616d15aeb6bcd859acc9375fea46593c0d6d9a03e507036cfba",
+    "data/dynamics_maps/sizes_m1_W10_Ly128_0_orb1_e1e-11_p0.npz": "c60cb4c57bee3c2df9dc220a72d135bba6534b89e00b1205637da45a5c12525d",
+    "data/dynamics_maps/sizes_m1_W10_Ly32_0_orb1_e1e-11_p0.npz": "4d5a69f37427bc31ecb4c255614f5581ea2dd3175bed62506031058c1c380aad",
+    "data/dynamics_maps/sizes_m1_W10_Ly512_0_orb1_e1e-11_p0.npz": "45b925d25451404764c74dec5149a551b6cb916ef53e1b670433060e56b43f54",
+    "data/dynamics_maps/sizes_m1_W10_Ly64_0_orb1_e1e-11_p0.npz": "72f423b71a8e8fee6f7fb079f3c9c23f91a051de9246293ac9c58721a5a82155",
+    "data/dynamics_maps/sizes_m1_W16_Ly256_0_orb1_e1e-11_p0.npz": "09e4767f25f2de8cd796cdaf5688b6604f61fd1c8e126bbcf39b75ca55747edd",
+    "data/dynamics_maps/sizes_m1_W6_Ly256_0_orb1_e1e-11_p0.npz": "df0f33df6a8b0c86ba938f8c838943282a7bc057d5bd6c5fafa792a7e4cf5806",
+    "data/dynamics_maps/spec_aniso_p0.npz": "92b2dab7c3ebb43593ad8df9485defc5017bce6dc3bfadf258d5ae722204dc9b",
+    "data/dynamics_maps/spec_atomic_p0.npz": "09bbd88ead70d232a3019ca907b2b311fef51ac230ca5680511772396b973630",
+    "data/dynamics_maps/spec_m1_p0.01.npz": "7e0582c786459ffa4ecda48e0a0d01eced7fd66dcc8bbf59fa56785b6cb77334",
+    "data/dynamics_maps/spec_m1_p0.05.npz": "5ae011e27741723790a8b38ae1774c67ffb609b40c72cb5bb9ebffc977b73a0e",
+    "data/dynamics_maps/spec_m1_p0.15.npz": "214f4312d1b298e60fdba186778ffc8c33a93b7a1f46aeef7675cd99016f23e3",
+    "data/dynamics_maps/spec_m1_p0.3.npz": "959d7bf77204fcbf3b7cb9ba2082c8ea0985c601bafff12ed5deb2c7ce56b7fd",
+    "data/dynamics_maps/spec_m1_p0.6.npz": "503fe43d4890e4551595c745c675b1629cf4cd54f5215edc82330df8b33eef95",
+    "data/dynamics_maps/spec_m1_p0.npz": "7c7e8b3bbaa148199c7ef6ff786c7fa8707b7125d409af2db5d36e27d9e9ba20",
+    "data/dynamics_maps/spec_m1_p1.npz": "52f781c0d16ab076fc954561b6ab30d46c061419e3a7006e8844598d820a5086",
+    "data/dynamics_maps/spec_p1_p0.npz": "a653d7bc82769b3e806fc3767b331173ae27946602ddb23e6b9c44f10023a0a1",
+    "data/dynamics_maps/spec_p3_p0.npz": "17e6a6d3c700b4b84773c751c955a667a5c640b01bf270ffa59a0c904c3dd577",
+    "data/dynamics_maps/spec_rev_p0.npz": "00cfcae32722922430eb05c6a0917cd3c30ecde6aacc4e06676c7811d1743ecb",
+    "data/dynamics_purification.csv": "7e14f456ce22b1a7aaf64d7b365b7538a8af6736a8e2bafb0b55ea25af502398",
+    "data/dynamics_purification_run.json": "5e0eac748bd3321bf50a46f7dcaddf9c8003325333f8740ae1c721144d8b477b",
+    "data/dynamics_run.json": "4ab1fa5583aa705a248769a37c687f6bc89480a3aec608ed5482349bd770761a",
+    "data/dynamics_truncations.csv": "1f16234845bc08c4ac46de6e43feb92af7d159bfb5fe94423f452f76cac25f13",
+    "data/dynamics_window_slopes.csv": "09a170e7ebb3938643f701b3b4008f48ccbe909e2015eec23be949fa056b4737",
+    "data/high_precision.csv": "7cb83a35ea797fd3ad6ccb6a4b56c9d5986e4ec6bffe121e2de559d7aa25c0d0",
+    "data/mass_fronts.csv": "e3fd7848adcae3b4e7dda8c104ce657810b83d3d65d63907f7ee66ad5c58751b",
+    "data/mass_maps/m+0.5.npz": "71598a8fc83cb68cd7438c638716595055038553583e17f098d6e7f92b3c39a8",
+    "data/mass_maps/m+1.5.npz": "9d91c71f7b413e25d5a5f3e61243d3c4cf3c9b0514963e509006a768ecfe1db7",
+    "data/mass_maps/m+2.5.npz": "4bfe63b93a1e4461a14c740079ceb8663767bf58d975eaa7c415f66e3215c5c3",
+    "data/mass_maps/m+4.npz": "d597b86ec49d2fd1d5efe0b652cd36abe2c1c437a8924795918526224443a247",
+    "data/mass_maps/m-0.5.npz": "d590390502d45bed471426b7870a69e6db7b4edb61768e3458d2709fe7182733",
+    "data/mass_maps/m-1.5.npz": "eab46da79fffcc1811eb103b58e7f47c8bb110d24050e3fc621b462e1c184206",
+    "data/mass_maps.csv": "b626b328e3f4b2669250bc5a5a2bac85c8539900dcbe3726c5a862ba99e48955",
+    "data/mass_truncations.csv": "8cd6036453d097a64e8b233085977a155ef5d04a4ef3c3d9b4878440ef8643cb",
+    "data/noise_depth.csv": "027efb4b4b44415e34cb695cdb3cdfe66ac05f67e2a58e25207da5dd4726e579",
+    "data/noise_entropies.csv": "bcb707b0b13caf94694c3f40a67fc74fbc7285a964469dc47726af34ea0b9187",
+    "data/optimized_cones.csv": "86346f2458418a508758e52a5e0b26907ead74e177e9a7260f8ff2b5a2b7331d",
+    "data/parameter_summary.csv": "b8efe953f0effb1f25e5ca177e51cff6f4a2a3cc696808c5aeacff9f4bc3e6db",
+    "data/separated_J.csv": "1c60a7ca4712e025e3fc1d1deb779bc8e15e42c78d9b5fb59994f087e8b2a89a",
+    "data/static_asymmetric.csv": "492c1c04f8db3559004fdf85e560a9c4157e45143bb88a29adc002fb7eb89359",
+    "data/static_effective_lengths.csv": "028ea5cb8a0f57cda8c6bcb12c5f8f91934162f8472b55a3bc245d5cd279e3d6",
+    "data/static_envelopes.csv": "1ae6a9adb089e4fe885c8630bb4b04a3b0c62790b8a56e809ebbfbdb485e62ff",
+    "data/static_fit_residuals.csv": "205552466ee3295f18cd9f614222c414d10f64d9c74ec98ae2b5b4e865a0c5eb",
+    "data/static_fits.csv": "51bf3d44b32d4831b5400410ec7236566a1bbf20655b0e51638dbd594735b93e",
+    "data/static_interlacing.csv": "c3a6fc1ef5c6fcd6bc9ecf736844e53270f5243d9ff09e6eefcbda6f32a7de85",
+    "data/static_lengths.csv": "b4a605568dfc12bc6bd2152e59d213d6f83b84b42d6841b40a7a1e8be05f94d2",
+    "data/static_profiles.csv": "dcac89b5bf302ade1099a91561364f12b4ccdb42a1042d5fe7f87ccc0aad5591",
+    "data/static_tail.csv": "1c41b07cd3fb54381a61ecfb7f2cba8b96d36b93c91b1ad049c669072765187c",
+    "data/static_tail_checks.csv": "ea762b0d41dd94befa8937ea9df8346b973b3da146a871577430b47724cbd4af",
+    "data/static_tail_extra.csv": "ca20febb302ff60ccbeb3f94786afbfc28eb86c1b7d6b6f92be0ec90bf3d55c0",
+    "data/static_tail_fits.csv": "933c8a4cff2bf9f37a5026a1086946677c1beef66036fde04d46bdf12740302a",
+    "data/static_tail_sensitivity.csv": "ad49e52c67d848a445a8b3e062b5845a57a1fa076da07b3201128fc48786b77f",
+    "data/static_tail_slopes.csv": "fb3a113fbf63e3451d12e60a362daa76a61c88505bff93d13ac60bc3248f97c2",
+    "data/static_tail_wide.csv": "78e617ad2cd0a78b7ed1a31e55b8766067bb372a4455cabdff1daf20e4e821a2"
+  },
+  "python": "3.9.6",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4",
+    "pytest": "8.4.2"
+  },
+  "precision_reference": "mpmath 1.3.0, 60 decimal digits",
+  "conventions": "C_ij=<c_j^dagger c_i>; U=rho^is, Heisenberg U^dagger O U. Natural logs, lattice spacing 1. Fixed source at (depth,0).",
+  "region_masks": "Coordinate generators in models.py, static.py, commutator.py, dynamics.py. W<=Lx/2; y periodic. Disk sectors clockwise.",
+  "seeds": "Deterministic grids. Randomized comparisons use seeds specified in tests; disk Fock 21397, contour Fock 873.",
+  "parameter_index": "parameter_summary.csv; for row-specific sizes, cutoffs, masks, times and probes use named tables and dynamics_manifest.csv",
+  "thresholds": [
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "principal_log_cutoff": 1e-11,
+  "calculation_commands": [
+    [
+      "run_static.py"
+    ],
+    [
+      "run_static.py",
+      "--extra",
+      "--out",
+      "data/additional_static"
+    ],
+    [
+      "run_static_tail.py"
+    ],
+    [
+      "run_static_tail.py",
+      "--wide",
+      "--out",
+      "data/static_tail_wide.csv"
+    ],
+    [
+      "run_static_tail.py",
+      "--extra",
+      "--out",
+      "data/static_tail_extra.csv"
+    ],
+    [
+      "check_static_tail.py"
+    ],
+    [
+      "check_static_interlacing.py"
+    ],
+    [
+      "run_commutator.py"
+    ],
+    [
+      "run_dynamics.py"
+    ],
+    [
+      "run_purification.py"
+    ],
+    [
+      "run_mass_scan.py"
+    ],
+    [
+      "check_precision.py"
+    ],
+    [
+      "check_depth_svd.py"
+    ],
+    [
+      "run_noise.py"
+    ],
+    [
+      "run_commutator.py",
+      "--noise"
+    ]
+  ],
+  "analysis_commands": [
+    [
+      "plot_static.py"
+    ],
+    [
+      "plot_static.py",
+      "--data",
+      "data/additional_static"
+    ],
+    [
+      "plot_static_tail.py"
+    ],
+    [
+      "plot_commutator.py"
+    ],
+    [
+      "plot_dynamics.py"
+    ],
+    [
+      "plot_atlas.py"
+    ],
+    [
+      "summarize.py"
+    ],
+    [
+      "assemble_report.py"
+    ]
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "primary_L": 48,
+  "radii": [2, 3, 4, 5, 6, 8, 10, 12],
+  "other_L": [24,32],
+  "models": {
+    "m-1": [-1, false, 1, false],
+    "m+1": [1, false, 1, false],
+    "m+3": [3, false, 1, false],
+    "reflected": [-1, true, 1, false],
+    "aniso": [-1, false, 0.7, false],
+    "atomic": [0, false, 1, true],
+    "m-1.5": [-1.5, false, 1, false],
+    "m-0.5": [-0.5, false, 1, false],
+    "m+0.5": [0.5, false, 1, false],
+    "m+1.5": [1.5, false, 1, false],
+    "m+2.5": [2.5, false, 1, false],
+    "m+4": [4, false, 1, false]
+  },
+  "cutoffs": [1e-8,1e-11,1e-14],
+  "derivative_steps": [0.01,0.003,0.001,0.0003],
+  "noise_grid": [0,0.01,0.05,0.15,0.3,0.6,1]
+}

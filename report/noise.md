@@ -1,0 +1,31 @@
+## Positive noise, entropic locality, and a second depth test
+
+Mix each physical mode with an independent half-occupied fermion mode by an onsite number-conserving beam splitter, with system amplitude $\sqrt{1-p}$ and ancilla amplitude $\sqrt p$. Zero initial cross-covariance gives $C_p=(1-p)C_0+pI/2$. The channel commutes with restriction. For $p>0$, all marginal one-particle occupations lie in $[p/2,1-p/2]$. At $p=1$ the state is maximally mixed and its modular Heisenberg action is the identity. The unperturbed parent band Chern number still labels this experimental family. No mixed-state Chern or central-charge assignment is made.
+
+At radius eight, the $m=-1$ disk commutator for $p=0,0.01,0.05,0.15,0.3,0.6,1$ is respectively 1.047186, 0.917834, 0.683046, 0.395240, 0.185456, 0.029071, and zero. The boundary CMI of a one-site core at $\ell=4$ on the $16\times24$, $W=6$ cylinder falls from 0.00106453 to 0.00052087 at $p=0.05$ and 0.00006331 at $p=0.6$. The corresponding MI is 0.00058058, 0.00045998 and 0.00006293. The raw maximally mixed CMI is $2.84\times10^{-14}$. Changes to the propagation amplitudes also depend on the probe and the disconnected baseline.
+
+### A size-uniform exponential bound for each fixed positive noise level
+
+For this Gaussian family one can prove exponential MI and CMI decay near the cut at every *fixed* $0<p<1$. This deduction uses a uniform gap to deterministic one-particle occupations. The following argument is related to the trace-power expansion of Negari et al., whose Section V gives a polynomial CMI bound under MI clustering in a more general Gaussian setting. [Negari et al., v1](https://arxiv.org/html/2610.01860v1)
+
+Set $Q=I-2C_p$ and $q=1-p<1$. Every principal compression $Q_X$ has norm at most $q$. For some $\mu>0$ the absolute weighted row sum $K_\mu=\max(1,\sup_i\sum_j |Q_{ij}|e^{\mu d(i,j)})$ is finite uniformly over the tori. Indeed, the Bloch projector of a fixed gapped QWZ Hamiltonian is analytic in a complex neighborhood of the real momentum torus. Shifting Fourier contours gives exponential decay of its infinite-lattice kernel. The sampled torus kernel is its periodization, which preserves the row-sum bound for a smaller $\mu$. Restriction can only lower the sum. We use $W\le L_x/2$, for which pairwise graph distances inside the strip agree with the parent torus metric.
+
+Binary entropy has the absolutely convergent trace expansion
+$$
+ S(X)=n_X\log2-\sum_{n=2,4,\ldots}\frac{\mathrm{tr}\,Q_X^n}{n(n-1)}.
+$$
+In the CMI combination, the dimension terms cancel. The trace combination at power $n$ keeps exactly the closed walks in $ABC$ that visit both $A$ and $C$. Write $g=\mathrm{dist}(A,C)$ and $r_A$ for the **number of orbitals** in $A$. For short walks, mark a visit to $A$ in at most $n$ ways. The closed walk travels distance at least $2g$. Taking absolute values and summing the products of weighted matrix elements bounds the trace combination by $nr_A K_\mu^n e^{-2\mu g}$.
+
+For long walks pair the traces on $ABC$ and $BC$, and likewise on $AB$ and $B$. Deleting $A$ by a zero-padded compression changes a matrix by rank at most $2r_A$ and norm at most $2q$. Telescoping powers and using the trace norm of that change bounds each pair by $4r_A n q^n$. Pick $\alpha>0$ with $\alpha\log K_\mu<\mu$, and split the series at $n=\lfloor\alpha g\rfloor$. The short sum is bounded by a constant times $r_A(1+g)e^{-\mu g}$, the long sum by a constant times $r_A q^{\lfloor\alpha g\rfloor}$. Absorbing the polynomial gives $I(A:C\mid B)\le C(p)r_A e^{-\gamma(p)g}$ for some positive $\gamma(p)$ independent of sizes and sets. Taking the whole domain to be $A\cup C$ with empty $B$ gives the MI statement. Core growth in the asymmetric neighborhoods costs only a polynomial on this lattice. These bounds thus also imply a size-uniform vanishing static regulated tail for even contractions under the support assumptions above. No numerical value of the conservative asymptotic rate is needed or claimed. The large-power estimate loses its exponential decay at $p=0$. This argument leaves the pure-parent boundary question open.
+
+### An ordinary operator-norm lower bound on a faithful cylinder
+
+A second diagnostic is available for rank-one parity probes. Restrict the exact full-space commutator of evolved and unevolved parities to the one-particle sector. The one-particle parities are reflections about unit vectors $u=e^{ish_R}|0\rangle$ and $v=|x\rangle$. In their two-dimensional span, put $z=|\langle v,u\rangle|$. Direct evaluation gives
+$$
+ \|[I-2uu^\dagger,I-2vv^\dagger]\|_\infty=4z\sqrt{1-z^2}.
+$$
+This is a lower bound on the full Fock-space norm. A range-one circuit of depth $D<r$ has zero commutator with the target site. If it approximates the modular unitary modulo phase to ordinary norm $\epsilon$, its evolved probe and the exact probe differ by at most $2\epsilon$, so the exact commutator is at most $4\epsilon$. The witness uses the operator norm directly and needs no static-clustering correction or number-conserving assumption on the circuit. Even fermionic gates, wire locality on the cylinder, and disjoint gates per layer suffice.
+
+At $m=-1,p=0.05,s=8,y=-19$ on the $W=10,L_y=128$ cylinder we find $z=0.01233554242$ and the commutator lower bound 0.04933841544. At $W=6,L_y=64$ the value differs by less than $10^{-10}$. For $\epsilon=0.01$ the threshold is 0.04, so **depth at least 19** is required on either finite cylinder. A path through the interior cannot shorten the periodic tangential graph distance 19. The noisy state is faithful and every occupation is at least 0.025 away from a logarithmic endpoint. This is a finite-instance numerical witness with a 0.00934 margin, independently tested against dense one-particle evolution on a smaller lattice. It does not rely on the late-time dispersion or certify a thermodynamic scaling law. At that same point $G=-9.68\times10^{-6}$, far below $8\epsilon$. The requested quarter-regulated witness and this ordinary commutator have quantitatively different sensitivities.
+
+![Local noise suppresses the disk response. On the right the ordinary commutator gives a depth exclusion wherever the two finite-cylinder curves lie above the dashed line. The plotted ordinate is independent of the regulated contour.](../figures/noise_and_depth.png)

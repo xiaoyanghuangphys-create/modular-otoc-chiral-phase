@@ -1,0 +1,77 @@
+{
+  "procedure": "Comparison of archived arrays and independently generated arrays from reproduce.py --full, on matching labeled finite grids.",
+  "comparison_python": "3.9.6",
+  "npz_files": 106,
+  "max_abs_F_map_difference": 0.0,
+  "max_difference_across_all_npz_fields_including_spectral_weights": 0.0,
+  "static_profiles": {
+    "compared_rows": 835,
+    "max_abs_delta": {
+      "cmi": 0.0,
+      "mi": 0.0
+    }
+  },
+  "resolvent_tails": {
+    "compared_rows": 165,
+    "max_abs_delta": {
+      "cmi": 5.79486198270889e-15
+    }
+  },
+  "interlacing": {
+    "compared_rows": 4,
+    "max_abs_delta": {
+      "cmi": 0.0
+    }
+  },
+  "disk_and_noise": {
+    "compared_rows": 128,
+    "max_abs_delta": {
+      "J": 0.0
+    }
+  },
+  "local_errors": {
+    "compared_rows": 11664,
+    "max_abs_delta": {
+      "E": 0.0,
+      "E2_raw": 0.0,
+      "F": 0.0,
+      "G": 0.0,
+      "eta": 0.0
+    }
+  },
+  "depth": {
+    "compared_rows": 3328,
+    "max_abs_delta": {
+      "observed_abs_G": 0.0,
+      "static_correction": 3.858025010572419e-15,
+      "depth_at_least": 0.0
+    }
+  },
+  "SVD_benchmark": {
+    "compared_rows": 5,
+    "max_abs_delta": {
+      "G": 0.0,
+      "static_correction": 0.0,
+      "margin": 0.0,
+      "depth_at_least": 0.0
+    }
+  },
+  "precision": {
+    "compared_rows": 24,
+    "max_abs_delta": {
+      "reference_G": 0.0,
+      "double_G": 0.0
+    }
+  },
+  "quarter_contour_optima": {
+    "compared_rows": 960,
+    "max_abs_delta": {
+      "measured_E": 0.0,
+      "measured_CMI": 0.0,
+      "grid_exponential": 3.931750294228209e-06
+    }
+  },
+  "parameter_rows": 18,
+  "interpretation": "Maximum absolute differences between two executions of the finite grids.",
+  "front_table_decompressed_byte_identical": true
+}

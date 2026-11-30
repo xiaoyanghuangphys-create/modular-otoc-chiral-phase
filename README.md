@@ -1,0 +1,30 @@
+# Chiral modular-flow numerics
+
+A reproducible Gaussian-fermion study of entanglement-cut locality, directed regulated propagation, and the ordinary circuit depth of finite modular unitaries.
+
+**Read the [main report](report/report.md), [PDF edition](report/report.pdf), or [one-page findings](report/summary.md).** All 14 quick tests pass. A fresh full run reproduced all 106 NPZ files array-for-array. [Clean-run comparison](report/reproduction_check.json). The [parameter table](data/parameter_summary.csv) records results and unresolved quantities for all 18 parent/noise settings. The [map atlas](figures/parameter_atlas.pdf) compares both insertion conventions. The parent workspace’s earlier modular-flow project is a separate checkout.
+
+## Run locally
+
+The archived calculations used CPython 3.9.6, NumPy 2.0.2, SciPy 1.13.1 and Matplotlib 3.9.4. Python 3.9–3.12 is suitable for the pinned scientific dependencies. From this repository:
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pytest -q
+python scripts/reproduce.py --analysis-only
+```
+
+Use `python scripts/reproduce.py --full` to regenerate all raw data and repeat the analysis. The full run performs dense diagonalization and quadrature for the largest strip masks. The long-circumference dynamics instead use independent $k_y$ blocks. The runner limits BLAS threads. It replaces generated tables and figures in this checkout; a fresh clone permits an independent reproduction and comparison. For the PDF add `python -m pip install -r requirements-report.txt` then `python scripts/render_report.py`. You can also pass `--pdf` to the reproduction driver. For individual scripts that import the package, set `PYTHONPATH=src`.
+
+## Files and conventions
+
+- [Source and assumptions audit](report/sources.md). The repository contains generated results and citations. To consult the supplied note, supply your local `modular_markov_note.pdf` and the Lim–Kim v2 paper, sometimes named `2508.16826v2 (2).pdf`, under the ignored `local_sources/` directory. These materials are optional for running the numerical scripts. The note’s hash is in the audit.
+- [Numerical model and kernels](src/chiral_modular) implement the lower-band projector, Chern sign, actual marginal modular flow, cyclic Gaussian determinants, CMI and target-specific static witness.
+- [Run and plot scripts](scripts), [finite-grid parameters](configs/disk.json), [test suite](tests) and [validation report](report/validation.md).
+- [Data index, code hashes and commands](data/manifest.json), [dynamical map manifest](data/dynamics_manifest.csv), [uniform static corrections](data/dynamics_purification.csv), [finite-depth exclusions](data/dynamics_depth.csv), [independent SVD benchmark](data/depth_svd.csv), and [direct cone comparisons](data/optimized_cones.csv).
+- [Raw static profiles](data/static_profiles.csv) measure the entire exterior. The [wide-strip CMI](data/static_tail_wide.csv) uses a local resolvent; the [same-geometry interlacing result](data/static_interlacing.csv) provides an independent evaluation. Tables retain negative roundoff values.
+- Figures are available in PNG with companion PDF or SVG. Stored `.npz` maps use signed tangential coordinates and contain $F(s,y)$, the one-probe $Q$, time and coordinate axes. Recover $F_d=Q^2$, $G=F-F_d$ and temporal changes from these arrays. Missing threshold crossings in the CSVs are blank.
+
+All postprocessing is local. The exact support convention and operator-norm error model are explained in the report. Exponential pure-edge CMI and a thermodynamic fixed-threshold butterfly velocity remain open.

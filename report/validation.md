@@ -1,0 +1,24 @@
+## Validation and numerical precision
+
+The production algorithms use momentum-sector or real-space one-particle covariances. Tests construct explicit Fock matrices only on small systems. Error figures below are absolute.
+
+| Comparison | Result or acceptance criterion |
+|---|---|
+| Fourier versus directly assembled hopping Hamiltonian on a $4\times6$ torus | Entrywise error below $5\times10^{-14}$, Hermiticity below $2\times10^{-15}$, projector residual below $5\times10^{-15}$, trace within $10^{-12}$ of 24 |
+| Pure-parent CMI versus MI using independent restrictions | Difference below $2\times10^{-12}$; also checked product and maximally mixed entropy |
+| Four-mode Fock density, full block determinant and low-rank determinant | Noncommuting rotated probes, positive/negative times, and reduced Slater states agree within $1.23\times10^{-15}$; independent FFT/direct evaluation within $2.78\times10^{-16}$ |
+| Independent Gaussian entropy, commutator and entropy derivative | Nonzero random-state $J=0.06198358337$ agrees with the Fock trace within $6.0\times10^{-16}$; derivative error falls from $5.62\times10^{-6}$ to $5.61\times10^{-10}$ as the step falls from $10^{-2}$ to $10^{-4}$ |
+| Local marginal flow versus explicit Schatten norm | Checks $E^2$, equal-time and full-buffer zero, actual marginal generator, two- and four-factor contour inequalities |
+| Purification, Hodge signs and static bound | Exact small-Fock identity includes a number-changing even observable on a disconnected exterior and validates the local doubled rotation |
+| Operator-norm witness using a full-rank noisy state | Dense single-particle evolution agrees with momentum-space overlap and commutator norm within $10^{-13}$ |
+| Long-buffer CMI | Cross-checks use ordinary entropy subtraction, independent particle/hole integrals, quadrature order, widths and parent sizes; raw values and estimated floors are preserved |
+
+**High-precision stress test.** For $m=-1$, $16\times24$, $W=6$, we rebuilt the Bloch field, partial Fourier transform, covariance diagonalizations, and contour reference inverses with 60-decimal arithmetic. For each mode the two- or four-factor reference block was inverted directly; summing its contributions gives a determinant on insertion space. The smallest nondeterministic particle/hole distance in this reference was $1.51\times10^{-25}$. Deterministic modes at $k_y=0$ were assigned zero energy on detecting distances below $10^{-48}$. We compared two depths, $s=0,2,12,32$ and four corresponding separations, including wrap-sensitive points deliberately used only as precision tests. Maximum $G$ discrepancies relative to the reference were $1.49\times10^{-4}$, $2.19\times10^{-7}$ and $3.39\times10^{-7}$ for double-precision phase cutoffs $10^{-8},10^{-11},10^{-14}$. The smallest cutoff does not systematically improve the eigenvalues computed in double precision. At $s=2,y=-3$ the edge reference is 0.02156711038 and the $10^{-11}$ result is 0.02156717772. [60-decimal reference values](../data/high_precision.csv)
+
+Across the main maps the largest imaginary residual is $5.93\times10^{-17}$. In the 11,520 main truncation rows the smallest raw $E^2$ is $-4.44\times10^{-16}$. The largest apparent excess of $E$ over a zero theorem bound is $2.11\times10^{-8}$, consistent with the square root of subtraction error at $s=0$. The raw diagnostics retain those points. The conditional-information floor is method dependent; a positive quadrature residual alone is insufficient evidence of a resolved tail. Systematic changes with grid, geometry, fit window and clipping are reported as sensitivities, without assigning sampling-based confidence intervals to deterministic calculations.
+
+A clean execution of the full driver regenerated all 18 parameter settings from empty data and figures directories. Every array in 106 NPZ files matched exactly, as did the 835 dense static profiles, all disk commutators, all 11,664 truncation rows on the compared observables, and all numerical minimum depths. All 165 resolvent-tail CMI values agreed within $5.8\times10^{-15}$ nats. The largest change in an optimized finite-grid exponential upper bound was $3.94\times10^{-6}$. [Comparison of the two runs](reproduction_check.json)
+
+All 14 quick tests passed. The same-size, radius-40 real-axis interlacing check on the width-44 cylinder gives $7.37160\times10^{-11}$ nats, within $7.4\times10^{-14}$ of the log-resolvent evaluation.
+
+Run the complete quick suite with `python3 -m pytest -q` from the repository root. The separate reproduction driver runs the larger finite-size, quadrature, and arbitrary-precision checks. The tests for the orientation, static theorem, and purity use independent constructions; success of a test is a consistency check for the finite calculations and cannot prove a thermodynamic limit.

@@ -1,0 +1,28 @@
+{
+  "source_sha256": {
+    "src/chiral_modular/models.py": "36e71b7f8998559df087babb7280a03e59986f481469f03a5f4918d1b466dd5f",
+    "src/chiral_modular/dynamics.py": "3de3a4c1a0466328a603941c10bed98622e11855ebf568f3bf5e418a448aff12",
+    "src/chiral_modular/purification.py": "65a54526ae567f417826cb7992b5706ff5c6d6ec90d19060ddb98f2456fece3c",
+    "scripts/run_purification.py": "326746998d8b2f0b35e729c739efb03df97dad5a717191ac4e1b6d0ef7cbfa9b"
+  },
+  "versions": {
+    "python": "3.9.6",
+    "scipy": "1.13.1",
+    "numpy": "2.0.2"
+  },
+  "input_manifest_sha256": "81a445bbd659c56010576d88d55aba7fe2e5dc036c406f8d41acb16d84098e04",
+  "statistical_seed": "deterministic",
+  "distance": "graph ball strictly <g; full 2D nearest-neighbor cylinder",
+  "contour": "fixed orbital-1 source, targets on layer zero",
+  "numerical_allowance": {
+    "overlap_squared": 1e-12,
+    "tail_norm": 1e-12,
+    "signal": 1e-08
+  },
+  "operator_norm_tolerances": [
+    0.0001,
+    0.0005,
+    0.001,
+    0.005
+  ]
+}
